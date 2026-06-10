@@ -34,17 +34,17 @@
     }
 
     :root {
-      --ink: #0C0D0E;
-      --ink-2: #1A1C1E;
-      --ink-3: #2C2F32;
-      --paper: #F4F0EB;
-      --paper-2: #EDE8E1;
-      --paper-3: #E5DFD6;
-      --brick: #D94F1E;
-      --brick-2: #F06030;
-      --brick-light: #FDF1EC;
-      --blueprint: #2A5C8F;
-      --blueprint-light: #EBF2F9;
+      --ink: #0B1225;
+      --ink-2: #111B30;
+      --ink-3: #1D2B45;
+      --paper: #F5F7FA;
+      --paper-2: #EDF0F5;
+      --paper-3: #E2E7F0;
+      --brick: #E6B800;
+      --brick-2: #FFD026;
+      --brick-light: #FFFBE6;
+      --blueprint: #0B3D91;
+      --blueprint-light: #E8F0FE;
       --white: #FFFFFF;
       --text: #1A1C1E;
       --text-2: #4A4F56;
@@ -65,7 +65,7 @@
 
     body {
       font-family: 'Inter', sans-serif;
-      background: var(--paper);
+      background: #F5F7FA;
       color: var(--text);
       overflow-x: hidden;
       line-height: 1.7
@@ -166,7 +166,7 @@
 
     .btn-brick {
       background: var(--brick);
-      color: #fff;
+      color: #0B1225;
       padding: 15px 32px;
       border-radius: var(--r);
       font-size: 15px
@@ -174,8 +174,9 @@
 
     .btn-brick:hover {
       background: var(--brick-2);
+      color: #0B1225;
       transform: translateY(-2px);
-      box-shadow: 0 8px 28px rgba(217, 79, 30, 0.30)
+      box-shadow: 0 8px 28px rgba(230, 184, 0, 0.30)
     }
 
     .btn-ghost-w {
@@ -348,7 +349,7 @@
     }
 
     .mob-nav a:hover {
-      color: var(--brick-2)
+      color: #FFD026
     }
 
     .mob-nav-btns {
@@ -451,9 +452,9 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(217, 79, 30, .12);
-      border: 1px solid rgba(217, 79, 30, .28);
-      color: #E8855A;
+      background: rgba(230, 184, 0, 0.12);
+      border: 1px solid rgba(230, 184, 0, 0.28);
+      color: #FFD026;
       padding: 7px 16px;
       border-radius: 4px;
       font-size: 11px;
@@ -466,7 +467,7 @@
     .live-dot {
       width: 7px;
       height: 7px;
-      background: #E8855A;
+      background: #FFD026;
       border-radius: 50%;
       animation: ld 2s infinite
     }
@@ -491,7 +492,7 @@
     }
 
     .hero-h1 .r {
-      color: var(--brick-2)
+      color: #FFD026
     }
 
     .hero-tagline {
@@ -552,7 +553,7 @@
       font-family: 'Syne', sans-serif;
       font-size: 34px;
       font-weight: 800;
-      color: var(--brick-2);
+      color: #FFD026;
       line-height: 1
     }
 
@@ -610,7 +611,7 @@
 
     .hp-item:hover {
       background: rgba(217, 79, 30, .10);
-      border-color: rgba(217, 79, 30, .25)
+      border-color: rgba(230, 184, 0, 0.20)
     }
 
     .hp-icon {
@@ -761,7 +762,7 @@
 
     /* ─ ABOUT ─ */
     .about-sec {
-      background: var(--white)
+      background: #FFFFFF
     }
 
     .about-inner {
@@ -804,7 +805,7 @@
       top: 32px;
       right: -16px;
       background: var(--brick);
-      color: #fff;
+      color: #0B1225;
       border-radius: var(--r-lg);
       padding: 24px 28px;
       text-align: center;
@@ -816,12 +817,12 @@
       font-size: 42px;
       font-weight: 800;
       line-height: 1;
-      color: #fff
+      color: #0B1225
     }
 
     .ai-badge .sm {
       font-size: 11px;
-      color: rgba(255, 255, 255, .70);
+      color: rgba(0, 0, 0, 0.55);
       letter-spacing: 1px;
       text-transform: uppercase;
       margin-top: 4px
@@ -961,7 +962,7 @@
       font-family: 'Syne', sans-serif;
       font-size: 12px;
       font-weight: 700;
-      color: rgba(255, 255, 255, .45);
+      color: rgba(255, 255, 255, 0.60);
       letter-spacing: 1px
     }
 
@@ -1048,11 +1049,11 @@
 
     .calc-left .eyebrow {
       margin-bottom: 16px;
-      color: #E8855A
+      color: #FFD026
     }
 
     .calc-left .eyebrow::before {
-      background: #E8855A
+      background: #FFD026
     }
 
     .calc-left .d3 {
@@ -1133,6 +1134,7 @@
 
     .estimate-result {
       background: var(--brick);
+      color: #0B1225;
       border-radius: var(--r-lg);
       padding: 24px;
       margin: 20px 0;
@@ -1146,7 +1148,7 @@
 
     .est-label {
       font-size: 11px;
-      color: rgba(255, 255, 255, .75);
+      color: rgba(0, 0, 0, 0.55);
       letter-spacing: 1.5px;
       text-transform: uppercase;
       margin-bottom: 6px
@@ -1156,13 +1158,13 @@
       font-family: 'Syne', sans-serif;
       font-size: 32px;
       font-weight: 800;
-      color: #fff;
+      color: #0B1225;
       line-height: 1
     }
 
     .est-note {
       font-size: 12px;
-      color: rgba(255, 255, 255, .70);
+      color: rgba(0, 0, 0, 0.55);
       margin-top: 6px
     }
 
@@ -1217,15 +1219,15 @@
       background: var(--brick);
       border-color: var(--brick);
       transform: translateY(-6px);
-      box-shadow: 0 12px 32px rgba(217, 79, 30, .28)
+      box-shadow: 0 12px 32px rgba(230, 184, 0, 0.28)
     }
 
     .proc-step:hover .proc-n {
-      color: #fff
+      color: #0B1225
     }
 
     .proc-step:hover .proc-icon {
-      color: rgba(255, 255, 255, .75)
+      color: rgba(0, 0, 0, 0.60)
     }
 
     .proc-icon {
@@ -1258,7 +1260,7 @@
 
     /* ─ WHY US / COMPARISON ─ */
     .compare-sec {
-      background: var(--white)
+      background: #FFFFFF
     }
 
     .compare-table {
@@ -1289,7 +1291,7 @@
     }
 
     .ct-head .us {
-      color: var(--brick-2);
+      color: #FFD026;
       display: flex;
       align-items: center;
       gap: 8px
@@ -1395,7 +1397,7 @@
       top: 14px;
       left: 14px;
       background: var(--brick);
-      color: #fff;
+      color: #0B1225;
       font-size: 10px;
       font-weight: 700;
       padding: 5px 11px;
@@ -1496,7 +1498,7 @@
 
     /* ─ TEAM ─ */
     .team-sec {
-      background: var(--white)
+      background: #FFFFFF
     }
 
     .team-label {
@@ -1650,7 +1652,7 @@
 
     .accred-badge:hover {
       border-color: var(--brick);
-      box-shadow: 0 4px 20px rgba(217, 79, 30, .12)
+      box-shadow: 0 4px 20px rgba(230, 184, 0, 0.12)
     }
 
     .accred-badge .ab-icon {
@@ -1713,8 +1715,8 @@
     .c-ico {
       width: 42px;
       height: 42px;
-      background: rgba(217, 79, 30, .12);
-      border: 1px solid rgba(217, 79, 30, .25);
+      background: rgba(230, 184, 0, 0.12);
+      border: 1px solid rgba(230, 184, 0, 0.20);
       border-radius: var(--r);
       display: flex;
       align-items: center;
@@ -1740,7 +1742,7 @@
     }
 
     .c-row a:hover {
-      color: var(--brick-2)
+      color: #FFD026
     }
 
     .hours {
@@ -1870,7 +1872,7 @@
 
     /* ─ FAQ ─ */
     .faq-sec {
-      background: var(--white);
+      background: #FFFFFF;
       padding: 88px 5%
     }
 
@@ -1977,27 +1979,27 @@
     }
 
     .cta-band .eyebrow {
-      color: rgba(255, 255, 255, .65);
+      color: rgba(0, 0, 0, 0.50);
       justify-content: center;
       margin-bottom: 16px
     }
 
     .cta-band .eyebrow::before {
-      background: rgba(255, 255, 255, .65)
+      background: rgba(0, 0, 0, 0.50)
     }
 
     .cta-band h2 {
       font-family: 'Syne', sans-serif;
       font-size: clamp(28px, 4vw, 50px);
       font-weight: 800;
-      color: #fff;
+      color: #0B1225;
       letter-spacing: -1.5px;
       margin-bottom: 16px
     }
 
     .cta-band p {
       font-size: 18px;
-      color: rgba(255, 255, 255, .78);
+      color: rgba(0, 0, 0, 0.60);
       margin-bottom: 36px;
       line-height: 1.75;
       font-weight: 300
@@ -2085,7 +2087,7 @@
 
     .f-soc a:hover {
       background: var(--brick);
-      color: #fff;
+      color: #0B1225;
       border-color: var(--brick)
     }
 
@@ -2114,7 +2116,7 @@
     }
 
     .f-links a:hover {
-      color: var(--brick-2)
+      color: #FFD026
     }
 
     .footer-btm {
@@ -2163,11 +2165,13 @@
     }
 
     .float-btn.phone {
-      background: var(--brick)
+      background: var(--brick);
+      color: #0B1225
     }
 
     .float-btn.phone:hover {
       background: var(--brick-2);
+      color: #0B1225;
       transform: scale(1.08)
     }
 
@@ -2229,6 +2233,7 @@
       width: 24px;
       height: 24px;
       background: var(--brick);
+      color: #0B1225;
       border-radius: 5px;
       display: flex;
       align-items: center;
@@ -2267,7 +2272,7 @@
 
     .back-top:hover {
       background: var(--brick);
-      color: #fff;
+      color: #0B1225;
       border-color: var(--brick)
     }
 
@@ -2457,7 +2462,7 @@
       <div class="hero-inner">
         <div>
           <div class="hero-chip"><span class="live-dot"></span>Cebu City · Licensed Engineers</div>
-          <h1 class="d1 hero-h1">ALLIED<br><span class="r">PROS</span><br>ENG'G</h1>
+          <h1 class="d1 hero-h1">ALLIED<br><span style="color:var(--brick)">PROS</span><br>ENG'G</h1>
           <p class="hero-tagline">Your trusted partner for comprehensive engineering solutions — from initial design to
             final commissioning. Residential, commercial, and industrial.</p>
           <div class="hero-btns">
@@ -2803,7 +2808,7 @@
         <div class="calc-left">
           <p class="eyebrow" style="margin-bottom:16px">New Feature</p>
           <h2 class="d3" style="color:#fff;margin-bottom:16px">Instant Project <span
-              style="color:var(--brick-2)">Estimate</span></h2>
+              style="color:#FFD026">Estimate</span></h2>
           <p style="font-size:15px;color:rgba(255,255,255,.55);line-height:1.85;margin-bottom:28px">Get a rough ballpark
             cost for your project in seconds — no commitment, no personal information needed. Our team will refine it
             with a free detailed quote.</p>
@@ -3025,7 +3030,7 @@
         <p class="eyebrow" style="justify-content:center;margin-bottom:10px;color:rgba(255,255,255,.55)"><span
             style="background:rgba(255,255,255,.55);width:20px;height:1.5px;display:inline-block;margin-right:10px"></span>Products
         </p>
-        <h2 class="d3" style="color:#fff">Engineering <span style="color:var(--brick-2)">Products</span></h2>
+        <h2 class="d3" style="color:#fff">Engineering <span style="color:#FFD026">Products</span></h2>
         <p class="body-sub" style="color:rgba(255,255,255,.45)">We supply and install industrial-grade products for
           every scope and sector.</p>
       </div>
